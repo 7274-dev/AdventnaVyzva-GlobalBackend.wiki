@@ -12,6 +12,7 @@ __Parameters:__
 |----------|--------|-------------------------|
 | username | String | plain-text username     |
 | password | String | SHA-512 hashed password |
+
 __Return type:__ 
 ```json
 {
@@ -26,6 +27,7 @@ __Parameters:__
 | Header | Type   | Description  |
 |--------|--------|--------------|
 | token  | String | user's token |
+
 __Return type:__ It's always the same.
 ```json
 {
@@ -42,6 +44,7 @@ __Parameters:__
 | username | String | username for the new account   |
 | password | String | SHA-512 hashed user's password |
 | name     | String | user's full name               |
+
 __Return type:__
 ```json
 {
@@ -66,6 +69,7 @@ __Parameters:__
 | username | String | username for the new account   |
 | password | String | SHA-512 hashed user's password |
 | name     | String | user's full name               |
+
 __Return type:__
 ```json
 {
@@ -86,6 +90,7 @@ __Parameters:__
 | Query parameter | Type | Description                           |
 |-----------------|------|---------------------------------------|
 | userId          | Long | userId of the user you want to delete |
+
 __Return type on success:__ 
 ```json
 {
@@ -108,6 +113,7 @@ __Parameters:__
 |-----------------|--------|-------------------------------------------------------|
 | userId          | Long   | userId of the user of which password you are changing |
 | newPassword     | String | SHA-512 hashed new password                           |
+
 __Return type on success:__
 ```json
 {
@@ -138,6 +144,7 @@ __Parameters:__
 | username | String | username for the new account   |
 | password | String | SHA-512 hashed user's password |
 | name     | String | user's full name               |
+
 __Return type:__
 ```json
 {
@@ -158,6 +165,7 @@ __Parameters:__
 | Query parameter | Type | Description                           |
 |-----------------|------|---------------------------------------|
 | userId          | Long | userId of the user you want to delete |
+
 __Return type on success:__ 
 ```json
 {
@@ -180,6 +188,7 @@ __Parameters:__
 |-----------------|--------|-------------------------------------------------------|
 | userId          | Long   | userId of the user of which password you are changing |
 | newPassword     | String | SHA-512 hashed new password                           |
+
 __Return type on success:__
 ```json
 {
@@ -212,6 +221,7 @@ __Parameters:__
 | text      | String                   | markdown text of the homework               |
 | due       | Date (dd-MM-yy HH:mm:ss) | due date for this homework                  |
 | fromDate  | Date (dd-MM-yy HH:mm:ss) | date from which this homework can be opened |
+
 __Return type:__
 ```json
 {
@@ -256,6 +266,7 @@ __Parameters:__
 | text       | String                   | new (or old) markdown text of the homework               |
 | due        | Date (dd-MM-yy HH:mm:ss) | new (or old) due date for this homework                  |
 | fromDate   | Date (dd-MM-yy HH:mm:ss) | new (or old) date from which this homework can be opened |
+
 __Return type:__
 ```json
 {
@@ -282,6 +293,7 @@ __Parameters:__
 |------------|--------------------------|----------------------------------------------------------|
 | filename   | String                   | name of the file                                         |
 | data       | ByteArray                | raw byte data of the file                                |
+
 __Return type:__
 ```json
 {
