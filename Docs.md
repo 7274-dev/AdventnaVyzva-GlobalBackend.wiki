@@ -6,7 +6,9 @@ Every API call will return *status code 402* if the token is not present or you 
 # Without authentication
 ## /login
 __Method:__ POST 
-__Description__: Get a token from the user's credentials (tokens expire after 2 hours) 
+
+__Description__: Get a token from the user's credentials (tokens expire after 2 hours)  
+
 __Parameters:__  
 | Header   | Type   | Description             | 
 |----------|--------|-------------------------|
@@ -22,7 +24,9 @@ __Return type:__
 
 ## /logout
 __Method:__ POST 
+
 __Description__: Invalidate a user's token 
+
 __Parameters:__ 
 | Header | Type   | Description  |
 |--------|--------|--------------|
@@ -37,7 +41,9 @@ __Return type:__ It's always the same.
 
 ## *Temporary:* /register
 __Method:__ POST 
+
 __Description:__ Register a *student* new account 
+
 __Parameters:__ 
 | Header   | Type   | Description                    |
 |----------|--------|--------------------------------|
@@ -62,7 +68,9 @@ __Return type:__
 
 ## /api/admin/student
 __Method__: PUT 
+
 __Description:__ Create a new *student* account 
+
 __Parameters:__  
 | Header   | Type   | Description                    |   
 |----------|--------|--------------------------------|
@@ -85,7 +93,9 @@ __Return type:__
 
 ## /api/admin/student
 __Method:__ DELETE 
+
 __Description:__ Delete a student's account 
+
 __Parameters:__ 
 | Query parameter | Type | Description                           |
 |-----------------|------|---------------------------------------|
@@ -107,7 +117,9 @@ __Return type if the `userId` isn't a student's `userId` or the `userId` doesn't
 
 ## /api/admin/student
 __Method:__ PATCH 
+
 __Description:__ Change a student's password 
+
 __Parameters:__ 
 | Query parameter | Type   | Description                                           |
 |-----------------|--------|-------------------------------------------------------|
@@ -137,7 +149,9 @@ __Return type if the `userId` isn't a student's `userId` or the `userId` doesn't
 
 ## /api/admin/teacher
 __Method__: PUT 
+
 __Description:__ Create a new *teacher* account 
+
 __Parameters:__  
 | Header   | Type   | Description                    |   
 |----------|--------|--------------------------------|
@@ -160,7 +174,9 @@ __Return type:__
 
 ## /api/admin/teacher
 __Method:__ DELETE 
+
 __Description:__ Delete a teacher's account 
+
 __Parameters:__ 
 | Query parameter | Type | Description                           |
 |-----------------|------|---------------------------------------|
@@ -182,7 +198,9 @@ __Return type if the `userId` isn't a teacher's `userId` or the `userId` doesn't
 
 ## /api/admin/teacher
 __Method:__ PATCH 
+
 __Description:__ Change a teacher's password 
+
 __Parameters:__ 
 | Query parameter | Type   | Description                                           |
 |-----------------|--------|-------------------------------------------------------|
@@ -212,7 +230,9 @@ __Return type if the `userId` isn't a teacher's `userId` or the `userId` doesn't
 
 ## /api/homework
 __Method:__ PUT 
+
 __Description:__ Create new homework 
+
 __Parameters:__ 
 | JSON body | Type                     | Description                                 |
 |-----------|--------------------------|---------------------------------------------|
@@ -241,7 +261,9 @@ __Return type:__
 
 ## /api/homework
 __Method:__ DELETE 
+
 __Description:__ Delete homework 
+
 __Parameters:__ 
 | Query parameter | Type                     | Description                                   |
 |-----------------|--------------------------|-----------------------------------------------|
@@ -256,7 +278,9 @@ __Return type:__
 
 ## /api/homework
 __Method:__ PATCH 
+
 __Description:__ Edit homework 
+
 __Parameters:__ 
 | JSON body  | Type                     | Description                                              |
 |------------|--------------------------|----------------------------------------------------------|
@@ -287,7 +311,9 @@ __Return type:__
 # Request for everyone! (authenticated)
 ## /api/file/upload
 __Method:__ POST 
+
 __Description:__ Upload a file to the server (when turning in homework or when assigning homework) 
+
 __Parameters:__ 
 | JSON body  | Type                     | Description                                              |
 |------------|--------------------------|----------------------------------------------------------|
@@ -307,7 +333,9 @@ __Return type:__
 
 ## /api/file/download
 __Method:__ GET 
+
 __Description:__ Download a file from the server 
+
 __Parameters:__ 
 | Query parameter | Type                     | Description                                                |
 |-------------------|--------------------------|----------------------------------------------------------|
@@ -317,7 +345,9 @@ __Return type:__ Literally the file
 
 ## /api/homework/class
 __Method:__ GET 
+
 __Description:__ Get all homework for a class 
+
 __Parameters:__ 
 | Query parameter | Type                     | Description                                                |
 |-------------------|--------------------------|----------------------------------------------------------|
@@ -345,7 +375,9 @@ __Return type:__
 
 ## /api/homework/date
 __Method:__ GET 
+
 __Description:__ Get all homework that can be opened and turned in at a given date 
+
 __Parameters:__ 
 | Query parameter  | Type                     | Description                                              |
 |------------------|--------------------------|----------------------------------------------------------|
@@ -374,7 +406,9 @@ __Return type:__
 
 ## /api/search/class
 __Method:__ GET 
+
 __Description:__ Get all classes that have a substring  in their name 
+
 __Parameters:__ 
 | Query parameters | Type   | Description                          |
 |------------------|--------|--------------------------------------|
@@ -395,7 +429,9 @@ __Return type:__
 
 ## /api/search/homework/title
 __Method:__ GET 
+
 __Description:__ Get all homework that have a substring in their title 
+
 __Parameters:__ 
 | Query parameters | Type   | Description                          |
 |------------------|--------|--------------------------------------|
@@ -423,7 +459,9 @@ __Return type:__
 
 ## /api/search/homework/title
 __Method:__ GET 
+
 __Description:__ Get all homework that have a substring in their text 
+
 __Parameters:__ 
 | Query parameters | Type   | Description                          |
 |------------------|--------|--------------------------------------|
@@ -451,7 +489,9 @@ __Return type:__
 
 ## /api/search/homework/any
 __Method:__ GET 
+
 __Description:__ Get all homework that have a substring in their text or title 
+
 __Parameters:__ 
 | Query parameters | Type   | Description                          |
 |------------------|--------|--------------------------------------|
@@ -479,7 +519,9 @@ __Return type:__
 
 ## /api/search/user
 __Method:__ GET 
+
 __Description:__ Get all users that have a substring in their name 
+
 __Parameters:__ 
 | Query parameters | Type   | Description                          |
 |------------------|--------|--------------------------------------|
