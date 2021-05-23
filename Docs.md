@@ -457,7 +457,7 @@ __Return type:__
 }
 ``` 
 
-## /api/search/homework/title
+## /api/search/homework/text
 __Method:__ GET 
 
 __Description:__ Get all homework that have a substring in their text 
